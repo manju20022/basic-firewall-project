@@ -1,4 +1,4 @@
-# Basic Firewall Project — Cyber365
+# Basic Firewall Project
 
 A small, safe, and well-documented **basic firewall** project intended for learning and lab use.
 It provides a simple rule-file driven firewall controller that can run in either **apply** mode
