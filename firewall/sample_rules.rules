@@ -1,0 +1,12 @@
+# Sample rules for demo (simple and safe)
+# Allow established related traffic
+ACCEPT INPUT all any any any any RELATED,ESTABLISHED
+# Allow loopback
+ACCEPT INPUT all any any any any -i lo
+# Allow SSH
+ACCEPT INPUT tcp any any any 22
+# Allow HTTP and HTTPS
+ACCEPT INPUT tcp any any any 80
+ACCEPT INPUT tcp any any any 443
+# Block a sample malicious IP (example IP reserved for documentation)
+DROP INPUT tcp 203.0.113.5 any any any
